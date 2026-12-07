@@ -39,6 +39,7 @@ class FlightInfoServiceImplTest {
     @Test
     void findFlightByDateFiltersByDayOfWeekAndSortsChronologically() throws ExecutionException, InterruptedException {
         Flight lateMonday = new Flight(LocalTime.of(15, 35), "Las Vegas", "LAS", "VS044", List.of(DayOfWeek.MONDAY));
+
         Flight earlyMondayB = new Flight(LocalTime.of(9, 0), "St Lucia", "UVF", "VS089", List.of(DayOfWeek.MONDAY));
         Flight earlyMondayA = new Flight(LocalTime.of(9, 0), "Grenada", "GND", "VS089", List.of(DayOfWeek.MONDAY));
         Flight midMonday = new Flight(LocalTime.of(11, 5), "Barbados", "BGI", "VS029", List.of(DayOfWeek.MONDAY, DayOfWeek.TUESDAY));
